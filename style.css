@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    background-color: rgb(160, 187, 211);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fffefb;
+}
+
+.player {
+    background: rgba(20, 15, 10, 0.8);
+    padding: 30px;
+    border-radius: 20px;
+    width: 320px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 40px rgba(0,0,0,0.7);
+}
+
+.cover {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    transition: transform 0.5s ease;
+}
+
+/* leve movimento tipo vinil */
+.cover:hover {
+    transform: rotate(-2deg) scale(1.03);
+}
+
+h2 {
+    font-size: 20px;
+    margin: 10px 0;
+    letter-spacing: 1px;
+}
+
+.controls {
+    margin-top: 15px;
+}
+
+.controls button {
+    background: transparent;
+    border: 1px solid #d4a373;
+    color: #f5e6ca;
+    font-size: 18px;
+    margin: 5px;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.controls button:hover {
+    background: #a5ccd8;
+    color: #98adc9;
+    transform: scale(1.1);
+}
+
+.play {
+    background: #d4a373;
+    color: #2c1e1e;
+    font-size: 22px;
+}
+
+.progress-container {
+    background: rgba(255,255,255,0.2);
+    height: 6px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 15px 0;
+}
+
+.progress {
+    background: linear-gradient(90deg, #f5e6ca, #d4a373);
+    height: 100%;
+    width: 0%;
+    border-radius: 5px;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    opacity: 0.8;
+}
